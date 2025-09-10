@@ -1,0 +1,53 @@
+=============================
+ Insights of Netflix Dataset
+=============================
+
+1. Movies vs TV Shows:
+- Movies: 5185
+- TV Shows: 147
+=> Netflix has more Movie than the other type.
+
+2. Content Added Per Year:
+- Peak year: 2019.0 with 1264 titles added.
+- Netflix content grew rapidly after 2015.
+
+3. Top Countries:
+- United States: 2130 titles
+- India: 910 titles
+- United Kingdom: 347 titles
+=> United States produces the most content.
+
+4. Top Genres:
+- Dramas: 1518 titles
+- Comedies: 1127 titles
+- Action & Adventure: 806 titles
+=> Dramas is the most common genre.
+
+5. Average Durations:
+- Average Movie Duration: 102.7 minutes
+- Average TV Show Length: 1.90 seasons
+
+6. Movie Duration Distribution:
+- Most movies are between 86 and 116 minutes.
+- Maximum duration observed: 253 minutes.
+
+7. Ratings Distribution:
+- TV-MA: 1822
+- TV-14: 1214
+- R: 778
+- PG-13: 470
+- TV-PG: 431
+=> The most common rating is TV-MA.
+
+8. Top Directors:
+- RaÃºl Campos: 18 titles
+- Marcus Raboy: 15 titles
+- Jay Karas: 15 titles
+=> RaÃºl Campos has directed the most titles.
+
+9. Ratings by Type:
+- TV-MA: 1822 titles
+- TV-14: 1214 titles
+- R: 778 titles
+=> TV Shows are mostly rated TV-MA and TV-14, while Movies are often rated R or PG-13.
+
